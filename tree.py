@@ -447,7 +447,7 @@ def main():
                 rgbs[idx] = (r, g, b)
 
             # Footer status bar
-            footer = f" HALEHOUND 3D ASCII TREE  |  rot {(math.degrees(angle) % 360):5.1f} deg  |  [Space] wave  [r] replay  [q] quit "
+            footer = f" HaleHound™ 3D ASCII TREE  |  rot {(math.degrees(angle) % 360):5.1f} deg  |  [Space] wave  [r] replay  [q] quit "
             footer = footer[:cols].center(cols)
             y_foot = rows - 1
             for ci, ch in enumerate(footer):

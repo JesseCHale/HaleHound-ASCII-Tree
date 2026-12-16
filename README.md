@@ -1,8 +1,22 @@
-# HaleHound 3D ASCII Christmas Tree
+```text
+ ██░ ██  ▄▄▄       ██▓    ▓█████  ██░ ██  ▒█████   █    ██  ███▄    █ ▓█████▄
+▓██░ ██▒▒████▄    ▓██▒    ▓█   ▀ ▓██░ ██▒▒██▒  ██▒ ██  ▓██▒ ██ ▀█   █ ▒██▀ ██▌
+▒██▀▀██░▒██  ▀█▄  ▒██░    ▒███   ▒██▀▀██░▒██░  ██▒▓██  ▒██░▓██  ▀█ ██▒░██   █▌
+░▓█ ░██ ░██▄▄▄▄██ ▒██░    ▒▓█  ▄ ░▓█ ░██ ▒██   ██░▓▓█  ░██░▓██▒  ▐▌██▒░▓█▄   ▌
+░▓█▒░██▓ ▓█   ▓██▒░██████▒░▒████▒░▓█▒░██▓░ ████▓▒░▒▒█████▓ ▒██░   ▓██░░▒████▓
+ ▒ ░░▒░▒ ▒▒   ▓▒█░░ ▒░▓  ░░░ ▒░ ░ ▒ ░░▒░▒░ ▒░▒░▒░ ░▒▓▒ ▒ ▒ ░ ▒░   ▒ ▒  ▒▒▓  ▒
+ ▒ ░▒░ ░  ▒   ▒▒ ░░ ░ ▒  ░ ░ ░  ░ ▒ ░▒░ ░  ░ ▒ ▒░ ░░▒░ ░ ░ ░ ░░   ░ ▒░ ░ ▒  ▒
+ ░  ░░ ░  ░   ▒     ░ ░      ░    ░  ░░ ░░ ░ ░ ▒   ░░░ ░ ░    ░   ░ ░  ░ ░  ░
+ ░  ░  ░      ░  ░    ░  ░   ░  ░ ░  ░  ░    ░ ░     ░              ░    ░
+```
+
+# HaleHound™ — 3D ASCII Christmas Tree
+
+**By [JesseCHale](https://github.com/JesseCHale) | [HaleHound.com](https://halehound.com)**
 
 Interactive 3D rotating ASCII Norway Spruce — runs either as a **zero-dependency terminal screensaver** (`tree.py`) or as a **standalone 60 FPS fullscreen browser / desktop screensaver** (`index.html`).
 
-![HaleHound 3D ASCII Christmas Tree Preview](preview.gif)
+![HaleHound™ 3D ASCII Christmas Tree Preview](preview.gif)
 
 Live demo: **https://jessechale.github.io/HaleHound-ASCII-Tree/**
 
@@ -47,4 +61,7 @@ curl -sL https://raw.githubusercontent.com/JesseCHale/HaleHound-ASCII-Tree/main/
 
 ---
 
-Built for [halehound.com](https://halehound.com). MIT License.
+## License & Trademark
+
+- **Source Code:** Released under the **[MIT License](LICENSE)** — Copyright (c) 2026 Jesse C. Hale.
+- **Trademark Notice:** **HaleHound™** and the HaleHound name, wordmark, ASCII branding, and [HaleHound.com](https://halehound.com) are trademarks of Jesse C. Hale. The MIT License applies to the source code only and does **not** grant permission to use the **HaleHound™** trademark, logo, or branding to market, endorse, or sell derivative or competing products without prior written permission.
