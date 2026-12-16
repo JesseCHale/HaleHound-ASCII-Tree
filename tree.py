@@ -55,11 +55,17 @@ GIFT_STYLES = [
 
 
 def enable_windows_ansi():
+    try:
+        if hasattr(sys.stdout, "reconfigure"):
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
     if not IS_WINDOWS:
         return
     try:
         import ctypes
         kernel32 = ctypes.windll.kernel32
+        kernel32.SetConsoleOutputCP(65001)
         handle = kernel32.GetStdHandle(-11)
         mode = ctypes.c_uint32()
         kernel32.GetConsoleMode(handle, ctypes.byref(mode))

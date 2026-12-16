@@ -35,7 +35,13 @@ python3 tree.py
 Or run directly without cloning:
 
 ```bash
+# macOS / Linux
 curl -sL https://raw.githubusercontent.com/JesseCHale/HaleHound-ASCII-Tree/main/tree.py | python3
+```
+
+```powershell
+# Windows (PowerShell / Windows Terminal)
+irm https://raw.githubusercontent.com/JesseCHale/HaleHound-ASCII-Tree/main/tree.py | python
 ```
 
 ### Terminal Options & Keys
